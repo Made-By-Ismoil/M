@@ -1,0 +1,173 @@
+:root {
+  --white: #ffffff;
+  --black: #000000;
+}
+::selection {
+  background-color: var(--black);
+  color: var(--white);
+}
+*,
+*::before,
+*::after {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  font-family: inherit;
+}
+ul,
+ol,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  list-style-type: none;
+}
+a {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  vertical-align: middle;
+}
+html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  height: 100%;
+  line-height: 1.5;
+  background-color: var(--white);
+  color: var(--black);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+.container {
+  width: 100%;
+  max-width: 1366px;
+  padding: 0 0px;
+  margin: 0 auto;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.header {
+    background: black;
+}
+.container {
+    width: 100%;
+    max-width: 1266px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+.header-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.header-logo-image {
+    display: block;
+}
+.header-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.header-lists {
+    list-style: none;
+    list-style-type: none;
+}
+.header-links {
+    text-decoration: none;
+}
+.header-links-texts {
+    color: white;
+}
+.hero {
+    margin: 114px;
+}
+.hero-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-title {
+    width: 743px;
+    height: 186px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 88px;
+    line-height: 93px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: black;
+}
+.card-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.card1 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
+.card2 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
+.card3 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
+.card4 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
+.card5 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
+.card6 {
+  width: 393px;
+  height: 396px;
+  text-align: center;
+}
